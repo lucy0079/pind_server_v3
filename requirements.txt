@@ -120,3 +120,5 @@ wsproto==1.2.0
 xyzservices==2025.4.0
 youtube-transcript-api==1.1.1
 yt-dlp==2025.6.30
+alembic
+python-jose[cryptography]
