@@ -47,12 +47,16 @@ alembic downgrade base
 
 ### 개발 서버 실행
 ```bash
-# HTTP
+# HTTP  
+
+conda activate final
 uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
+uvicorn app.main:app --reload --host localhost --port 8000
 
 # HTTPS (SSL 인증서 사용)
 uvicorn app.main:app --reload --host 0.0.0.0 --port 1636 --ssl-keyfile certs/192.168.18.124+3-key.pem --ssl-certfile certs/192.168.18.124+3.pem
 ```
+
 
 ### 데이터베이스 연결 테스트
 ```bash

@@ -1,7 +1,7 @@
 import openai
 import os
 import subprocess
-from youtube_transcript_api import YouTubeTranscriptApi
+from youtube_transcript_api import YouTubeTranscriptApi, NoTranscriptFound
 from pydub import AudioSegment
 
 def get_transcript_from_youtube(video_url: str) -> str:
